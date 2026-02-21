@@ -1,0 +1,77 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #0f1a3a, #1e2a78);
+  min-height: 100vh;
+  color: #f5e6c8;
+  font-family: 'Georgia', serif;
+}
+
+/* Royal Logo Styling */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: all 0.4s ease;
+  border-radius: 50%;
+  background: radial-gradient(circle, #d4af37, #8b6f1e);
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.6);
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.9);
+}
+
+/* Elegant Spin Animation */
+@keyframes royal-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo {
+    animation: royal-spin 25s linear infinite;
+  }
+}
+
+/* Royal Card Design */
+.card {
+  padding: 2em;
+  margin-top: 2rem;
+  background: linear-gradient(145deg, #1b1f5c, #2e3ba8);
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: #f8f1e4;
+}
+
+/* Royal Button Style */
+button {
+  background: linear-gradient(45deg, #d4af37, #ffd700);
+  color: #1b1f5c;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #ffd700, #fff5b7);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.6);
+}
+
+/* Subtext */
+.read-the-docs {
+  color: #d4af37;
+  font-style: italic;
+  margin-top: 1rem;
+}
